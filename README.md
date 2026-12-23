@@ -54,13 +54,3 @@ Launch both Backend (Port 5000) and Frontend (Port 5173) concurrently:
 ```bash
 npm run dev
 ```
-
----
-
-## 🔑 Demo Accounts
-
-| Role | Email | Password |
-|---|---|---|
-| **Administrator** | `admin@houseofas.com` | `password123` |
-| **Staff Member** | `staff@houseofas.com` | `password123` |
-| **Customer** | `player@gmail.com` | `password123` |
